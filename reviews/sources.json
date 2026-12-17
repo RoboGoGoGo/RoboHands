@@ -1,0 +1,258 @@
+{
+  "schemaVersion": 1,
+  "reviewedAt": "2026-12-17",
+  "method": "Official source and selected artifact-card inspection; no independent execution",
+  "projects": [
+    {
+      "project": "Ability Hand API",
+      "category": "Device APIs and purchased hand interfaces",
+      "repository": "https://github.com/psyonicinc/ability-hand-api",
+      "sourceRevision": "26ca07956df2caa471b935b6dafd2ced40c887a8",
+      "defaultBranch": "master",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/psyonicinc/ability-hand-api/blob/26ca07956df2caa471b935b6dafd2ced40c887a8/README.md",
+          "sha256": "a5fc65bd314f45ba539e1360a29257da85f8cc10144aa22fafa85d52712ea4d0"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/psyonicinc/ability-hand-api/blob/26ca07956df2caa471b935b6dafd2ced40c887a8/LICENSE",
+          "sha256": "3a32ef6a67ecacd0c833278d8a372af1faea1eaa8e3151cfa89589f39f891cc5"
+        }
+      ]
+    },
+    {
+      "project": "Allegro Hand ROS v4",
+      "category": "Device APIs and purchased hand interfaces",
+      "repository": "https://github.com/simlabrobotics/allegro_hand_ros_v4",
+      "sourceRevision": "b19b18ea130c4fbe343f2c178eec6cb55186a4ac",
+      "defaultBranch": "master",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/simlabrobotics/allegro_hand_ros_v4/blob/b19b18ea130c4fbe343f2c178eec6cb55186a4ac/README.md",
+          "sha256": "f6f57d03ed49e8166730be8468fef50053e0d46087f777a319142c0f1c8cb8bd"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/simlabrobotics/allegro_hand_ros_v4/blob/b19b18ea130c4fbe343f2c178eec6cb55186a4ac/LICENSE",
+          "sha256": "09c187439ecece8b00330e71eb988d3d30f29373c580dc31ab54200d0aa4deb4"
+        }
+      ]
+    },
+    {
+      "project": "Shadow Robot interfaces",
+      "category": "Device APIs and purchased hand interfaces",
+      "repository": "https://github.com/shadow-robot/sr_interface",
+      "sourceRevision": "01aca16f5a8d0ff468ff76eabf7c30af2df6c539",
+      "defaultBranch": "noetic-devel",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/shadow-robot/sr_interface/blob/01aca16f5a8d0ff468ff76eabf7c30af2df6c539/README.md",
+          "sha256": "823e07b26a44fb301f40d00f473e06327bf099b75e5010cfcfff62e51b6ab30e"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/shadow-robot/sr_interface/blob/01aca16f5a8d0ff468ff76eabf7c30af2df6c539/LICENSE",
+          "sha256": "6d0c3fdad8f1df2ba711da33c395854a845b98128d83d3f57fac9e70c720d240"
+        },
+        {
+          "path": "sr_robot_commander/package.xml",
+          "url": "https://github.com/shadow-robot/sr_interface/blob/01aca16f5a8d0ff468ff76eabf7c30af2df6c539/sr_robot_commander/package.xml",
+          "sha256": "586f9bdb6b6449fe1a4a0bc0244abe91c5d993085e2735d70d1da05ebc4890a2"
+        }
+      ]
+    },
+    {
+      "project": "Dex Retargeting",
+      "category": "Retargeting and motion collection",
+      "repository": "https://github.com/dexsuite/dex-retargeting",
+      "sourceRevision": "3f56141bc8bd2760d5e452e382937269554ebb21",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/dexsuite/dex-retargeting/blob/3f56141bc8bd2760d5e452e382937269554ebb21/README.md",
+          "sha256": "164615a094eff3770f9a6785b1576e6783585242317c0d011d044b3ffe8b534d"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/dexsuite/dex-retargeting/blob/3f56141bc8bd2760d5e452e382937269554ebb21/LICENSE",
+          "sha256": "9fe9a2d1a06b91db137b5f50ee4e3914b0b8c1df523b81bdd0a9d930e1ce6106"
+        }
+      ]
+    },
+    {
+      "project": "DexCap",
+      "category": "Retargeting and motion collection",
+      "repository": "https://github.com/j96w/DexCap",
+      "sourceRevision": "4b0bed0966c87368f3cde4476aadb7585c3b94b5",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/j96w/DexCap/blob/4b0bed0966c87368f3cde4476aadb7585c3b94b5/README.md",
+          "sha256": "47892ec4465ed1134f65a7428c0f0c9d90a8e82b6734c3c0aacdc06430ae9ef0"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/j96w/DexCap/blob/4b0bed0966c87368f3cde4476aadb7585c3b94b5/LICENSE",
+          "sha256": "2c4895d9ed331ef329ceb030bc6038b2792c4120ab56bbd8c637f697df9e5da8"
+        }
+      ]
+    },
+    {
+      "project": "GET-Zero",
+      "category": "Simulation models and learning implementations",
+      "repository": "https://github.com/real-stanford/get_zero",
+      "sourceRevision": "279652da160823521e881952f67870b0d98674ce",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/real-stanford/get_zero/blob/279652da160823521e881952f67870b0d98674ce/README.md",
+          "sha256": "e925274ba76d33fbe2d33ade93d3eb7f3f745e6916f244098db5f8b2b5aac8c8"
+        }
+      ]
+    },
+    {
+      "project": "LEAP Hand Isaac Lab",
+      "category": "Simulation models and learning implementations",
+      "repository": "https://github.com/leap-hand/LEAP_Hand_Isaac_Lab",
+      "sourceRevision": "c576e6a83183ba504aef8f57015f2899b799db1a",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/leap-hand/LEAP_Hand_Isaac_Lab/blob/c576e6a83183ba504aef8f57015f2899b799db1a/README.md",
+          "sha256": "08c78c232b8e3f71e9e57dc6a765f8686c02c1ba28d483a2c947e6732295c1ca"
+        }
+      ]
+    },
+    {
+      "project": "MuJoCo Menagerie hand models",
+      "category": "Simulation models and learning implementations",
+      "repository": "https://github.com/google-deepmind/mujoco_menagerie",
+      "sourceRevision": "c78175e250ba36b0c131b8886bdce64eb77bb22a",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/google-deepmind/mujoco_menagerie/blob/c78175e250ba36b0c131b8886bdce64eb77bb22a/README.md",
+          "sha256": "38128ddb7605a8af58e96b55a0b6c9795de5898b514334de51e990d8eb5402ff"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/google-deepmind/mujoco_menagerie/blob/c78175e250ba36b0c131b8886bdce64eb77bb22a/LICENSE",
+          "sha256": "bd2cacba14b5cb637068dad45cd0bc88bddb0c94c6ed094665befcb791686ba3"
+        }
+      ]
+    },
+    {
+      "project": "DexGraspNet",
+      "category": "Hardware and data with restricted or conflicting terms",
+      "repository": "https://github.com/PKU-EPIC/DexGraspNet",
+      "sourceRevision": "bd1b13d7248729af117e1d46aaa6266b147a3c7b",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/PKU-EPIC/DexGraspNet/blob/bd1b13d7248729af117e1d46aaa6266b147a3c7b/README.md",
+          "sha256": "c553ce950cd36fe70e547b75a6aae7254de31f5e6742f474154b7d9e85535f2c"
+        }
+      ]
+    },
+    {
+      "project": "DexGraspNet 2.0",
+      "category": "Hardware and data with restricted or conflicting terms",
+      "repository": "https://github.com/PKU-EPIC/DexGraspNet2",
+      "sourceRevision": "26ecd76121e3c8218ad53db9840cf34f6b81b076",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/PKU-EPIC/DexGraspNet2/blob/26ecd76121e3c8218ad53db9840cf34f6b81b076/README.md",
+          "sha256": "4919074edb0af357cb180cf4c4c7806273accc5bffd6919fbfe8cfb3afd1ef7f"
+        }
+      ]
+    },
+    {
+      "project": "DexMimicGen",
+      "category": "Hardware and data with restricted or conflicting terms",
+      "repository": "https://github.com/NVlabs/dexmimicgen",
+      "sourceRevision": "940e8a1b3ad70eb1925ada6b364b197de6bb2af9",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/NVlabs/dexmimicgen/blob/940e8a1b3ad70eb1925ada6b364b197de6bb2af9/README.md",
+          "sha256": "a681ec8b9ed19b75da890e590373896c6be9a6221b4b4d8ad9c842fd0eefd1c1"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/NVlabs/dexmimicgen/blob/940e8a1b3ad70eb1925ada6b364b197de6bb2af9/LICENSE",
+          "sha256": "c61872e27a1c33a016491dfd9145211deb46230ec4e94338e022df23ea81b9b5"
+        }
+      ]
+    },
+    {
+      "project": "Dexplore",
+      "category": "Hardware and data with restricted or conflicting terms",
+      "repository": "https://github.com/NVlabs/dexplore",
+      "sourceRevision": "d0b9320aa0495bf3df78d0cd44c2fad718f8a622",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/NVlabs/dexplore/blob/d0b9320aa0495bf3df78d0cd44c2fad718f8a622/README.md",
+          "sha256": "6e716d596d4f5364f0ccf8ee20c922da86153dc007bf43fda1008998da61a508"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/NVlabs/dexplore/blob/d0b9320aa0495bf3df78d0cd44c2fad718f8a622/LICENSE",
+          "sha256": "4cec73c5109e805c9fc2505d95b20bf324a8a520564c4ff9fc250e208563b16f"
+        }
+      ]
+    },
+    {
+      "project": "LEAP Hand API",
+      "category": "Hardware and data with restricted or conflicting terms",
+      "repository": "https://github.com/leap-hand/LEAP_Hand_API",
+      "sourceRevision": "b0d00c881d0119077b2cab771a6de44f5aaec904",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "readme.md",
+          "url": "https://github.com/leap-hand/LEAP_Hand_API/blob/b0d00c881d0119077b2cab771a6de44f5aaec904/readme.md",
+          "sha256": "d8a300f5476b2b10a5b32d0477db18e930e523ba6cd789a077d6f71f22ee0825"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/leap-hand/LEAP_Hand_API/blob/b0d00c881d0119077b2cab771a6de44f5aaec904/LICENSE",
+          "sha256": "b9937f749bea8689e83766f7a732c23e63730d3a4483ef827a6c6603c4a023be"
+        }
+      ]
+    },
+    {
+      "project": "Yale OpenHand hardware",
+      "category": "Hardware and data with restricted or conflicting terms",
+      "repository": "https://github.com/grablab/openhand-hardware",
+      "sourceRevision": "b10197dcd79e7bcfa92c6d5a0bfa479e6a789fba",
+      "defaultBranch": "master",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/grablab/openhand-hardware/blob/b10197dcd79e7bcfa92c6d5a0bfa479e6a789fba/README.md",
+          "sha256": "f974392f4f84b55218580efe6ae2f6caf268bcf9f79cd5c8787f44d253e38dd4"
+        },
+        {
+          "path": "LICENSE.md",
+          "url": "https://github.com/grablab/openhand-hardware/blob/b10197dcd79e7bcfa92c6d5a0bfa479e6a789fba/LICENSE.md",
+          "sha256": "e9618dd5151bb7e4509bd7b075258546d727f1be81556e9b57900cf16affce9e"
+        }
+      ]
+    }
+  ]
+}

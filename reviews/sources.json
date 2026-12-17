@@ -253,6 +253,236 @@
           "sha256": "e9618dd5151bb7e4509bd7b075258546d727f1be81556e9b57900cf16affce9e"
         }
       ]
+    },
+    {
+      "project": "Dex URDF",
+      "category": "Simulation models and learning implementations",
+      "repository": "https://github.com/dexsuite/dex-urdf",
+      "sourceRevision": "f5e7132f22108164577fea4c25ef99b5cc0e1900",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/dexsuite/dex-urdf/blob/f5e7132f22108164577fea4c25ef99b5cc0e1900/README.md",
+          "sha256": "2439328d57c7beaffa07d9b417dd9c943f451b451c1ce067cc4b86ce40b5928a"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/dexsuite/dex-urdf/blob/f5e7132f22108164577fea4c25ef99b5cc0e1900/LICENSE",
+          "sha256": "d14b27f75e984217cad872ec9facbd0b459375cc8e412d6fe77df339bc1b8dda"
+        }
+      ],
+      "reviewPath": "reviews/2026-12-17-round-2.md"
+    },
+    {
+      "project": "LEAP Hand V2 API",
+      "category": "Device APIs and purchased hand interfaces",
+      "repository": "https://github.com/leap-hand/LEAP_Hand_V2_API",
+      "sourceRevision": "eec4bd58274484271cdfc33d7c5a937b5c936f9b",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "readme.md",
+          "url": "https://github.com/leap-hand/LEAP_Hand_V2_API/blob/eec4bd58274484271cdfc33d7c5a937b5c936f9b/readme.md",
+          "sha256": "2433db7805f37c1e1d476cf54ebebb22f1fb1095ccbd706864e18e210f80a886"
+        }
+      ],
+      "reviewPath": "reviews/2026-12-17-round-2.md"
+    },
+    {
+      "project": "LEAP Hand V2 Advanced API",
+      "category": "Device APIs and purchased hand interfaces",
+      "repository": "https://github.com/leap-hand/LEAP_Hand_V2_Adv_API",
+      "sourceRevision": "a0936196e8fa0bcefff045d6fc02523d6da591f2",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/leap-hand/LEAP_Hand_V2_Adv_API/blob/a0936196e8fa0bcefff045d6fc02523d6da591f2/README.md",
+          "sha256": "e836473bf2a73d4dbff7b2a1912b248b0cc44fe4634418f3bc3fa65e74e0bf37"
+        }
+      ],
+      "reviewPath": "reviews/2026-12-17-round-2.md"
+    },
+    {
+      "project": "Allegro Hand V5 ROS 2",
+      "category": "Device APIs and purchased hand interfaces",
+      "repository": "https://github.com/Wonikrobotics-git/allegro_hand_ros2_v5",
+      "sourceRevision": "80bd4a88d2c59b8ad0242ec3730302bde61c84fb",
+      "defaultBranch": "master-4finger",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/Wonikrobotics-git/allegro_hand_ros2_v5/blob/80bd4a88d2c59b8ad0242ec3730302bde61c84fb/README.md",
+          "sha256": "eefd5eae85691ef618a1c65dcd12b0739949007c838a8421bc3ae21ce2f48532"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/Wonikrobotics-git/allegro_hand_ros2_v5/blob/80bd4a88d2c59b8ad0242ec3730302bde61c84fb/LICENSE",
+          "sha256": "1fe45dba5ed74a680ad1c68a704fe1e4a257bcafcf964f8ef531affe6f1d3c32"
+        }
+      ],
+      "reviewPath": "reviews/2026-12-17-round-2.md"
+    },
+    {
+      "project": "Allegro Hand V6 F ROS 2",
+      "category": "Device APIs and purchased hand interfaces",
+      "repository": "https://github.com/Wonikrobotics-git/allegro_hand_ros2_v6_f",
+      "sourceRevision": "c61211150261df2486ef37749fc0efd7106093f1",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/Wonikrobotics-git/allegro_hand_ros2_v6_f/blob/c61211150261df2486ef37749fc0efd7106093f1/README.md",
+          "sha256": "905237740a2f314bf98c85011767c22c0ebf62349e630727b39b13b3f4d41004"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/Wonikrobotics-git/allegro_hand_ros2_v6_f/blob/c61211150261df2486ef37749fc0efd7106093f1/LICENSE",
+          "sha256": "5ab751e925c0636eb64b12315be34bf60cb00010386092d399355c813a137d11"
+        }
+      ],
+      "reviewPath": "reviews/2026-12-17-round-2.md"
+    },
+    {
+      "project": "SCHUNK SVH ROS 2 driver",
+      "category": "Device APIs and purchased hand interfaces",
+      "repository": "https://github.com/SCHUNK-SE-Co-KG/schunk_svh_ros_driver",
+      "sourceRevision": "5012aa3f10b3400a2dbfa2450aa7a44d5f78344d",
+      "defaultBranch": "ros2",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/SCHUNK-SE-Co-KG/schunk_svh_ros_driver/blob/5012aa3f10b3400a2dbfa2450aa7a44d5f78344d/README.md",
+          "sha256": "223d1f07411dc84bc74c4feefa48d2bd42b4a33cb95ea6c5ae0190e37105d50b"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/SCHUNK-SE-Co-KG/schunk_svh_ros_driver/blob/5012aa3f10b3400a2dbfa2450aa7a44d5f78344d/LICENSE",
+          "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+        }
+      ],
+      "reviewPath": "reviews/2026-12-17-round-2.md"
+    },
+    {
+      "project": "DexHand CANFD interface",
+      "category": "Device APIs and purchased hand interfaces",
+      "repository": "https://github.com/dexrobot/pyzlg_dexhand",
+      "sourceRevision": "1ffd87c395f84c3e0178dc585be27ad04a2c47fe",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/dexrobot/pyzlg_dexhand/blob/1ffd87c395f84c3e0178dc585be27ad04a2c47fe/README.md",
+          "sha256": "93c082141dbf9799532854c9f602c34475f81a00f146ba6e25c2b8b80b73f8fd"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/dexrobot/pyzlg_dexhand/blob/1ffd87c395f84c3e0178dc585be27ad04a2c47fe/LICENSE",
+          "sha256": "2e9af8ae24469917dae34740a22bfe618f282208d7199b5a13db730920a3f0cb"
+        }
+      ],
+      "reviewPath": "reviews/2026-12-17-round-2.md"
+    },
+    {
+      "project": "Allegro hand teleoperation",
+      "category": "Retargeting and motion collection",
+      "repository": "https://github.com/Wonikrobotics-git/allegro_hand_teleoperation",
+      "sourceRevision": "d2207c4b1153e63b29681dc425e1a66b14d15276",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/Wonikrobotics-git/allegro_hand_teleoperation/blob/d2207c4b1153e63b29681dc425e1a66b14d15276/README.md",
+          "sha256": "7e9babccd5329cf4363a0846e82a3c4979de4b4f0b34529d243e8da6488ff7a4"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/Wonikrobotics-git/allegro_hand_teleoperation/blob/d2207c4b1153e63b29681dc425e1a66b14d15276/LICENSE",
+          "sha256": "d37b1a10ec30ee781db8100f7b3ed6f273476c79be544cb5398e24dcc484cf3c"
+        }
+      ],
+      "reviewPath": "reviews/2026-12-17-round-2.md"
+    },
+    {
+      "project": "Visual Dexterity / dexenv",
+      "category": "Simulation models and learning implementations",
+      "repository": "https://github.com/Improbable-AI/dexenv",
+      "sourceRevision": "ad9634e9d26cf5555d18728244a58f5b412c1eb2",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/Improbable-AI/dexenv/blob/ad9634e9d26cf5555d18728244a58f5b412c1eb2/README.md",
+          "sha256": "edfe5e6d62c68627e5baee4706e581cb86ad36f87fcf6b0e554121192d52e300"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/Improbable-AI/dexenv/blob/ad9634e9d26cf5555d18728244a58f5b412c1eb2/LICENSE",
+          "sha256": "d5b39c0af9eb8fa7dbea263cad5aea7a080cb0e2ec117335ea987692215ad783"
+        }
+      ],
+      "reviewPath": "reviews/2026-12-17-round-2.md"
+    },
+    {
+      "project": "Robotiq ROS legacy packages",
+      "category": "Historical gripper interfaces",
+      "repository": "https://github.com/ros-industrial/robotiq",
+      "sourceRevision": "45196f6558fe8ba9d89bc8a105396c68c3e7e892",
+      "defaultBranch": "kinetic-devel",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/ros-industrial/robotiq/blob/45196f6558fe8ba9d89bc8a105396c68c3e7e892/README.md",
+          "sha256": "ffd6628bc0df7d17cc239ee887ffcee25efff06066bbed013bc545673902ed8d"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/ros-industrial/robotiq/blob/45196f6558fe8ba9d89bc8a105396c68c3e7e892/LICENSE",
+          "sha256": "bfe9a4de3ec95dac1d2bf02df4d774ecfd6d492df1fa33476c3af5576bd08435"
+        }
+      ],
+      "reviewPath": "reviews/2026-12-17-round-2.md"
+    },
+    {
+      "project": "ROBOTIS RH-P12-RN",
+      "category": "Historical gripper interfaces",
+      "repository": "https://github.com/ROBOTIS-GIT/RH-P12-RN",
+      "sourceRevision": "58d06e797fd3835527ff2488775003ebc65fa6d6",
+      "defaultBranch": "master",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/ROBOTIS-GIT/RH-P12-RN/blob/58d06e797fd3835527ff2488775003ebc65fa6d6/README.md",
+          "sha256": "751bba5a231762e695ba414d046ce29eb82fe9d143d1017439fa94e8229769c2"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/ROBOTIS-GIT/RH-P12-RN/blob/58d06e797fd3835527ff2488775003ebc65fa6d6/LICENSE",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        }
+      ],
+      "reviewPath": "reviews/2026-12-17-round-2.md"
+    },
+    {
+      "project": "Seed Robotics ROS Robothands",
+      "category": "Device APIs and purchased hand interfaces",
+      "repository": "https://github.com/seedrobotics/ros_robothands",
+      "sourceRevision": "8a7f8de4d725df1228c1c0c93ad28ed2e646f78b",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/seedrobotics/ros_robothands/blob/8a7f8de4d725df1228c1c0c93ad28ed2e646f78b/README.md",
+          "sha256": "d6435065679304bb40d59ff7947ef53b2691e0afb051adacffbae122e2d5d6be"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/seedrobotics/ros_robothands/blob/8a7f8de4d725df1228c1c0c93ad28ed2e646f78b/LICENSE",
+          "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+        }
+      ],
+      "reviewPath": "reviews/2026-12-17-round-2.md"
     }
   ]
 }
